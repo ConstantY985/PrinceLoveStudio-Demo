@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pour toi ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+<div id="enveloppe">
+
+📩
+
+<h2>Tu as reçu une lettre...</h2>
+
+<button onclick="ouvrirLettre()">
+Ouvrir ❤️
+</button>
+
+</div>
+
+<div id="lettre" style="display:none;">
+
+<h1>À toi, Andréa Michelle ❤️</h1>
+
+<p id="texte"></p>
+
+<br>
+
+<button onclick="window.location.href='galerie.html'">
+Voir nos souvenirs 📸
+</button>
+
+</div>
+
+</div>
+
+<audio id="musique" loop>
+    <source src="music/amour.mp3" type="audio/mpeg">
+</audio>
+<script src="script.js"></script>
+
+</body>
+</html>

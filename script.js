@@ -1,0 +1,298 @@
+const btn = document.getElementById("startBtn");
+
+if(btn){
+    btn.addEventListener("click",()=>{
+        window.location.href="prenom.html";
+    });
+}
+
+function verifier(){
+
+const nom=document
+.getElementById("prenom")
+.value
+.trim()
+.toLowerCase();
+
+if(nom==="andréa michelle" || nom==="andrea michelle"){
+
+document.body.style.transition="1s";
+
+document.body.style.background="#ff5c8a";
+
+setTimeout(()=>{
+
+window.location.href="lettre.html";
+
+},1500);
+
+}else{
+
+document.getElementById("message").innerHTML=
+"❌ Ce n'est pas le prénom qui fait battre mon cœur ❤️";
+
+}
+
+}
+const lettre = `
+
+Ma chère Andréa Michelle,
+
+Depuis le 4 juin 2026, ma vie est différente.
+
+Je ne sais pas de quoi demain sera fait, mais je sais une chose...
+
+Chaque instant passé avec toi vaut énormément pour moi.
+
+Ton sourire, ta douceur, ton regard...
+
+Tout cela fait naître en moi une immense joie.
+
+Merci d'être entrée dans ma vie.
+
+Merci pour tous les moments que nous partageons.
+
+Je souhaite continuer à écrire cette belle histoire avec toi.
+
+Je t'aime plus que les mots ne peuvent le dire.
+
+❤️
+
+Constant Prince
+
+`;
+
+let index = 0;
+
+function ouvrirLettre(){
+
+document.getElementById("enveloppe").style.display="none";
+
+document.getElementById("lettre").style.display="block";
+
+ecrire();
+
+}
+
+function ecrire(){
+
+if(index < lettre.length){
+
+document.getElementById("texte").innerHTML += lettre.charAt(index);
+
+index++;
+
+setTimeout(ecrire,40);
+
+}
+
+}
+function agrandir(image){
+
+document.getElementById("popup").style.display="flex";
+
+document.getElementById("grandeImage").src=image.src;
+
+}
+
+function fermer(){
+
+document.getElementById("popup").style.display="none";
+
+}
+function creerCoeur(){
+
+const coeur=document.createElement("div");
+
+coeur.className="coeur";
+
+coeur.innerHTML="❤️";
+
+coeur.style.left=Math.random()*100+"%";
+
+coeur.style.animationDuration=
+(5+Math.random()*5)+"s";
+
+document.body.appendChild(coeur);
+
+
+setTimeout(()=>{
+
+coeur.remove();
+
+},10000);
+
+}
+
+setInterval(creerCoeur,500);
+function compteur(){
+
+const debut=new Date("2026-06-04");
+const maintenant=new Date();
+
+const jours=Math.floor(
+(maintenant-debut)/(1000*60*60*24)
+);
+
+const element=document.getElementById("jours");
+
+if(element){
+
+element.innerHTML=
+"❤️ "+jours+" jours d'histoire avec Andréa";
+
+}
+
+}
+
+compteur();
+function creerAmour(){
+
+    const element = document.createElement("div");
+
+    element.className = "falling";
+
+    const objets = [
+        "❤️",
+        "🌹",
+        "💗",
+        "✨"
+    ];
+
+    element.innerHTML =
+    objets[Math.floor(Math.random()*objets.length)];
+
+
+    element.style.left =
+    Math.random()*100 + "%";
+
+
+    element.style.animationDuration =
+    (4 + Math.random()*6) + "s";
+
+
+    element.style.fontSize =
+    (15 + Math.random()*25) + "px";
+
+
+    document.body.appendChild(element);
+
+
+    setTimeout(()=>{
+
+        element.remove();
+
+    },10000);
+
+}
+
+
+setInterval(creerAmour,700);
+document.addEventListener("DOMContentLoaded", ()=>{
+
+    const musicBtn = document.getElementById("musicBtn");
+    const musique = document.getElementById("musique");
+
+    if(musique){
+
+        const position = localStorage.getItem("positionMusique");
+
+        if(position){
+            musique.currentTime = parseFloat(position);
+        }
+
+        if(localStorage.getItem("musiqueActive") === "true"){
+
+            musique.play().catch(()=>{});
+
+        }
+
+        setInterval(()=>{
+
+            if(!musique.paused){
+
+                localStorage.setItem(
+                    "positionMusique",
+                    musique.currentTime
+                );
+
+            }
+
+        },1000);
+
+
+        window.addEventListener("beforeunload", ()=>{
+
+            localStorage.setItem(
+                "positionMusique",
+                musique.currentTime + 1
+            );
+
+        });
+
+    }
+
+
+    if(musicBtn && musique){
+
+        musicBtn.addEventListener("click", ()=>{
+
+            if(musique.paused){
+
+                musique.play();
+
+                localStorage.setItem(
+                    "musiqueActive",
+                    "true"
+                );
+
+                musicBtn.innerHTML="⏸️ Pause musique";
+
+
+            }else{
+
+                musique.pause();
+
+                localStorage.setItem(
+                    "musiqueActive",
+                    "false"
+                );
+
+                musicBtn.innerHTML="🎵 Écouter la musique";
+
+            }
+
+        });
+
+    }
+
+});
+function pluieAmour(){
+
+const element=document.createElement("div");
+
+element.className="falling";
+
+element.innerHTML=
+["❤️","🌹","💗","✨"][Math.floor(Math.random()*4)];
+
+
+element.style.left=Math.random()*100+"%";
+
+element.style.animationDuration=
+(4+Math.random()*5)+"s";
+
+
+document.body.appendChild(element);
+
+
+setTimeout(()=>{
+
+element.remove();
+
+},10000);
+
+}
+
+
+setInterval(pluieAmour,500);

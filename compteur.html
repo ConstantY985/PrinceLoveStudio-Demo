@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Notre histoire ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+<h1>❤️ Notre histoire ❤️</h1>
+
+<p>
+Depuis le 4 juin 2026, une belle histoire a commencé...
+</p>
+
+<h2 id="compteur"></h2>
+
+<p>
+Chaque jour est un nouveau souvenir à écrire ensemble ✨
+</p>
+
+<button onclick="continuer()">
+Voir la suite ❤️
+</button>
+
+</div>
+
+<audio id="musique" loop>
+    <source src="music/amour.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+<script>
+
+function afficherCompteur(){
+
+const debut = new Date("2026-06-04");
+const aujourd = new Date();
+
+const difference = aujourd - debut;
+
+const jours = Math.floor(
+difference / (1000 * 60 * 60 * 24)
+);
+
+document.getElementById("compteur").innerHTML =
+"❤️ "+jours+" jours depuis notre début ❤️";
+
+}
+
+afficherCompteur();
+
+
+function continuer(){
+
+window.location.href="fin.html";
+
+}
+
+</script>
+
+
+</body>
+</html>

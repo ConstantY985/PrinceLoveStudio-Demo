@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nos souvenirs ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+<h1>📸 Nos plus beaux souvenirs ❤️</h1>
+
+<div class="gallery">
+
+<img src="images/fond.jpg" onclick="agrandir(this)">
+
+<img src="images/photo1.jpg" onclick="agrandir(this)">
+
+<img src="images/photo2.jpg" onclick="agrandir(this)">
+
+</div>
+
+<br>
+
+<button onclick="window.location.href='compteur.html'">
+Continuer ❤️
+</button>
+
+</div>
+
+<div id="popup" onclick="fermer()">
+
+<img id="grandeImage">
+
+</div>
+
+<audio id="musique" loop>
+    <source src="music/amour.mp3" type="audio/mpeg">
+</audio>
+<script src="script.js"></script>
+
+</body>
+</html>

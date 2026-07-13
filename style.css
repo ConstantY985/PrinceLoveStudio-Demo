@@ -1,0 +1,433 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:url("images/fond.jpg") center center/cover no-repeat;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow-x:hidden;
+
+    font-family:Poppins,sans-serif;
+
+    position:relative;
+
+}
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    background:url("images/fond.jpg") center center/cover no-repeat;
+
+    filter:blur(6px);
+
+    transform:scale(1.1);
+
+    z-index:-2;
+
+}
+
+.overlay{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.55);
+
+backdrop-filter:blur(4px);
+
+}
+
+.container{
+
+position:relative;
+
+z-index:10;
+
+text-align:center;
+
+color:white;
+
+padding:40px;
+
+width:90%;
+
+max-width:800px;
+
+background:rgba(255,255,255,0.12);
+
+border-radius:25px;
+
+backdrop-filter:blur(15px);
+
+box-shadow:0 0 40px rgba(255,255,255,.2);
+
+animation:fade 2s;
+
+}
+
+h3{
+
+font-size:25px;
+
+margin-bottom:20px;
+
+font-weight:300;
+
+}
+
+h1{
+
+font-family:"Dancing Script",cursive;
+
+font-size:70px;
+
+color:#ffd6e7;
+
+margin-bottom:25px;
+
+}
+
+p{
+
+font-size:20px;
+
+line-height:1.8;
+
+max-width:700px;
+
+}
+
+button{
+
+margin-top:40px;
+
+padding:18px 45px;
+
+font-size:20px;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+background:#ff4f87;
+
+color:white;
+
+transition:.3s;
+
+box-shadow:0 0 25px rgba(255,79,135,.6);
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+input{
+
+margin-top:30px;
+
+width:320px;
+
+max-width:90%;
+
+padding:16px;
+
+font-size:18px;
+
+border:none;
+
+border-radius:40px;
+
+text-align:center;
+
+outline:none;
+
+}
+
+#message{
+
+margin-top:20px;
+
+font-size:20px;
+
+font-weight:bold;
+
+color:#ffd6e7;
+
+}
+#enveloppe{
+
+animation:fade 2s;
+
+}
+
+#lettre{
+
+background:white;
+
+color:#444;
+
+padding:40px;
+
+border-radius:20px;
+
+max-width:750px;
+
+line-height:1.8;
+
+box-shadow:0 0 40px rgba(0,0,0,.3);
+
+animation:fade 1.5s;
+
+}
+
+#lettre h1{
+
+color:#ff4f87;
+
+font-size:55px;
+
+margin-bottom:25px;
+
+}
+.gallery{
+
+display:flex;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:25px;
+
+margin-top:40px;
+
+}
+
+.gallery img{
+
+width:250px;
+
+border-radius:20px;
+
+cursor:pointer;
+
+transition:.4s;
+
+box-shadow:0 0 25px rgba(255,255,255,.3);
+
+}
+
+.gallery img:hover{
+
+transform:scale(1.08);
+
+}
+
+#popup{
+
+display:none;
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.85);
+
+justify-content:center;
+
+align-items:center;
+
+z-index:1000;
+
+}
+
+#popup img{
+
+max-width:90%;
+
+max-height:90%;
+
+border-radius:20px;
+
+}
+.coeur{
+    position:absolute;
+    color:#ff4f87;
+    font-size:25px;
+    animation:monter 8s linear infinite;
+}
+
+@keyframes monter{
+
+    0%{
+        transform:translateY(100vh);
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-10vh);
+        opacity:0;
+    }
+
+}
+.glow{
+
+animation: lumiere 2s infinite alternate;
+
+}
+
+@keyframes lumiere{
+
+from{
+text-shadow:0 0 10px #ff4f87;
+}
+
+to{
+text-shadow:0 0 40px #ffd6e7;
+}
+
+}
+
+#compteur{
+
+font-family:"Dancing Script",cursive;
+
+font-size:45px;
+
+color:#ffd6e7;
+
+margin:30px 0;
+
+animation:fade 2s;
+
+}
+.falling{
+
+position:fixed;
+
+top:-50px;
+
+font-size:25px;
+
+z-index:20;
+
+animation:tomber linear forwards;
+
+}
+
+
+@keyframes tomber{
+
+0%{
+
+transform:translateY(-10vh) rotate(0deg);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(110vh) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+@media(max-width:600px){
+
+h1{
+
+font-size:45px;
+
+}
+
+p{
+
+font-size:17px;
+
+}
+
+.container{
+
+padding:25px;
+
+}
+
+#lettre{
+
+padding:25px;
+
+}
+
+}
+.page{
+
+display:none;
+
+width:100%;
+
+height:100vh;
+
+}
+
+
+.page.active{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
