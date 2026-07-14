@@ -14,7 +14,7 @@ const nom=document
 .trim()
 .toLowerCase();
 
-if(nom==="andréa michelle" || nom==="andrea michelle"){
+if(nom==="emma" || nom==="émma"){
 
 document.body.style.transition="1s";
 
@@ -36,29 +36,26 @@ document.getElementById("message").innerHTML=
 }
 const lettre = `
 
-Ma chère Andréa Michelle,
+Ma chère Emma,
 
-Depuis le 4 juin 2026, ma vie est différente.
+Depuis que nos chemins se sont croisés, quelque chose a changé dans ma vie.
 
-Je ne sais pas de quoi demain sera fait, mais je sais une chose...
+Chaque jour passé à tes côtés est un souvenir précieux que je garde dans mon cœur.
 
-Chaque instant passé avec toi vaut énormément pour moi.
+Ton sourire illumine mes journées, ton regard m'apaise et ta présence rend chaque instant plus beau.
 
-Ton sourire, ta douceur, ton regard...
+Je ne sais pas ce que l'avenir nous réserve, mais une chose est certaine : je veux continuer à écrire cette belle histoire avec toi.
 
-Tout cela fait naître en moi une immense joie.
+Merci pour les rires, les souvenirs, les petits moments et tous ceux qui restent encore à vivre.
 
-Merci d'être entrée dans ma vie.
+J'espère que cette surprise te rappellera à quel point tu es importante pour moi.
 
-Merci pour tous les moments que nous partageons.
+Je t'aime aujourd'hui, demain et pour tous les jours à venir.
 
-Je souhaite continuer à écrire cette belle histoire avec toi.
+Avec tout mon amour,
 
-Je t'aime plus que les mots ne peuvent le dire.
+Lucas ❤️
 
-❤️
-
-Constant Prince
 
 `;
 
